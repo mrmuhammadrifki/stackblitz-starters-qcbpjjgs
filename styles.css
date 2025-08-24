@@ -1,0 +1,147 @@
+:root {
+  --orange: #df6b1f;
+  --blue: #2e6bd6;
+  --card-radius: 14px;
+  --maxw: 980px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #fff;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url('https://drive.google.com/file/d/1zaqeZ1JphEBxoHv3GLWdf5fXun8tSCTc/view?usp=sharing')
+      center/cover no-repeat fixed;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.page {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 28px 18px 40px;
+  position: relative;
+}
+.brand {
+  font-weight: 700;
+  font-size: 28px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.logo-mini {
+  position: absolute;
+  right: 18px;
+  top: 24px;
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff3;
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(2px);
+}
+.logo-mini img {
+  width: 24px;
+  height: 24px;
+}
+
+.tagline {
+  margin: 62px 0 22px;
+  text-align: center;
+  font-size: 28px;
+  line-height: 1.6;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+.divider {
+  height: 2px;
+  width: 100%;
+  background: #ffffffaa;
+  margin: 10px auto 26px;
+}
+
+.stack {
+  display: grid;
+  gap: 26px;
+}
+
+.card {
+  background: #fff;
+  color: #1a1a1a;
+  border-radius: var(--card-radius);
+  padding: 18px 22px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  border: 3px solid var(--blue);
+}
+.card.orange {
+  border-color: var(--orange);
+}
+
+.card h3 {
+  margin: 6px 0 14px;
+  font-weight: 700;
+  color: #1a1a1a;
+  font-size: 20px;
+}
+.card ol {
+  margin: 0 0 0 22px;
+  padding: 0;
+  line-height: 1.7;
+  color: var(--orange);
+}
+.card ul {
+  margin: 0 0 0 18px;
+  padding: 0;
+  line-height: 1.8;
+  list-style: disc;
+  color: var(--blue);
+}
+
+.cta {
+  margin: 6px 0 18px;
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 16px;
+  font-weight: 700;
+  background: var(--orange);
+  color: #fff;
+  cursor: pointer;
+}
+.cta:active {
+  transform: translateY(1px);
+}
+
+.footer {
+  margin-top: 8px;
+  text-align: center;
+  opacity: 0.92;
+  font-style: italic;
+  position: relative;
+  padding-top: 18px;
+}
+.footer::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: #ffffffaa;
+}
+
+@media (min-width: 900px) {
+  .tagline {
+    font-size: 30px;
+  }
+}
+@media (max-width: 520px) {
+  .tagline {
+    font-size: 22px;
+  }
+  .brand {
+    font-size: 24px;
+  }
+}
